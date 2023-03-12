@@ -22,9 +22,6 @@
 ## What Is Wireshark and How Is It Used? 
 
 
-> Feel free to stop at “How to Use Wireshark”
-- 
-
 > What is Wireshark?
 - Wireshark is a network protocol analyzer, or an application that captures packets from a network connection, such as from your computer to your home office or the internet.
 
