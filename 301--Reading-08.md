@@ -17,3 +17,28 @@
 
 >  Network Access Server (NAS) sends authentication requests to the ACS server and the server takes the decision to allow the user to access the network resource or not according to the credentials provided by the user. 
 
+
+
+
+## RADIUS Concepts
+
+- What are the benefits of using RADIUS for authentication and authorization?
+
+> Centralized management, enhanced security, scalability and flexibility
+
+
+- What is RADIUS and what does it stand for?
+
+> RADIUS (Remote Authentication Dial-In User Service) is a networking protocol used to provide centralized authentication, authorization, and accounting (AAA) management for users who connect and use network resources such as Wi-Fi, VPN, or wired connections.
+
+
+- Research: What encryption algorithms does RADIUS use?
+
+
+> - Message Digest 5 (MD5): MD5 is a widely used hash function that creates a fixed-length digest based on the input data. In RADIUS, MD5 is commonly used to hash the shared secret between the RADIUS client and server, which is used to encrypt and decrypt authentication data.
+
+> - Secure Hash Algorithm 1 (SHA-1): SHA-1 is a cryptographic hash function that creates a fixed-length output based on the input data. It is commonly used in RADIUS for hashing the shared secret between the client and server.
+
+> - Advanced Encryption Standard (AES): AES is a symmetric encryption algorithm that can be used to encrypt and decrypt authentication data in RADIUS. AES provides strong security and is widely used in many applications.
+
+> - Triple Data Encryption Standard (3DES): 3DES is a symmetric encryption algorithm that uses three iterations of the DES algorithm to provide strong encryption. It is less commonly used in RADIUS than AES.
