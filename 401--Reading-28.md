@@ -10,13 +10,13 @@ Explain some specifics of why a hacker might want to clear log files to a family
 What are three methods by which you can clear logs in a Windows system?
 
 - Event Viewer
-- PowerShell
-- Command Prompt
+- Meterpreter
+- Clearlogs.exe
 
 
 What are the four steps in the process of covering your tracks.
 
--Disable auditing
+- Disable auditing
 - Clearing logs
 - Modifying logs
 - Erasing command history
