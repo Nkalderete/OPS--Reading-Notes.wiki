@@ -3,8 +3,7 @@
 
 Explain how Burp Suite allows us to analyze web application traffic.
 
-- 
-Burp Suite is a powerful web application security testing tool that allows users to analyze and manipulate web application traffic. It intercepts and captures HTTP/S requests and responses, giving users the ability to inspect and modify parameters, headers, and payloads. With its wide range of features and plugins, Burp Suite enables comprehensive assessment of web application vulnerabilities and facilitates the identification of potential security flaws.
+- Burp Suite is a powerful web application security testing tool that allows users to analyze and manipulate web application traffic. It intercepts and captures HTTP/S requests and responses, giving users the ability to inspect and modify parameters, headers, and payloads. With its wide range of features and plugins, Burp Suite enables comprehensive assessment of web application vulnerabilities and facilitates the identification of potential security flaws.
 
 
 What does the Repeater tool allow us to do with requests?
